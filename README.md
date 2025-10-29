@@ -77,3 +77,4 @@ football-formation-planner/
 ├── style.css         # Styling and responsive layout
 ├── index.js          # Core logic and interactivity
 ├── README.md         # Project documentation
+# football-formation-planner-js
